@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EAPlus.Client/EAPlus.Client.csproj" />
+    <Project Path="src/EAPlus.Server/EAPlus.Server.csproj" />
+    <Project Path="src/EAPlus.Shared/EAPlus.Shared.csproj" />
+  </Folder>
+</Solution>
